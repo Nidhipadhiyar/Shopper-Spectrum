@@ -1,5 +1,8 @@
 # Shopper Spectrum
+
 ### Customer Segmentation and Product Recommendations in E-Commerce
+
+🚀 **Live Demo:** [Launch Shopper Spectrum](https://shopper-spectrum07.streamlit.app/)
 
 Shopper Spectrum is a machine learning-based application that analyzes e-commerce transaction data to identify customer purchasing patterns, segment customers based on their behavior, and recommend similar products.
 
@@ -17,25 +20,30 @@ The project combines **RFM Analysis, K-Means Clustering, and Collaborative Filte
 ## Application Features
 
 ### 1. Overview
+
 - Key business metrics and customer statistics.
 - Customer and transaction insights.
 - Summary of customer segments.
 
 ### 2. Exploratory Data Analysis
+
 - Transaction and sales analysis.
 - Product and country-level insights.
 - Visual exploration of purchasing patterns.
 
 ### 3. Customer Clustering
+
 - RFM-based customer segmentation.
 - K-Means clustering with four customer segments.
 - Cluster distribution and customer profiles.
 
 ### 4. Predict Customer Segment
+
 - Enter Recency, Frequency, and Monetary values.
 - Predict the corresponding customer segment using the trained model.
 
 ### 5. Product Recommendations
+
 - Select a product.
 - Discover similar products using a nearest-neighbors model.
 - Explore product similarity through visualizations.
@@ -102,7 +110,7 @@ Shopper-Spectrum/
 
 ## Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Nidhipadhiyar/Shopper-Spectrum.git
@@ -118,7 +126,7 @@ git lfs install
 git lfs pull
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
@@ -130,13 +138,13 @@ Activate it on Windows:
 .venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Run the application
+### 5. Run the Application
 
 ```bash
 streamlit run app.py
@@ -155,7 +163,7 @@ The application will open in your browser.
 
 ## Dataset
 
-The project uses the Online Retail transaction dataset containing customer purchases, product information, invoice details, quantities, prices, and country information.
+The project uses the **Online Retail transaction dataset**, containing customer purchases, product information, invoice details, quantities, prices, and country information.
 
 The dataset is used for customer behavior analysis, RFM feature engineering, segmentation, and product recommendations.
 
